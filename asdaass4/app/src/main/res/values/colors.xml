@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Dark Palette -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="background_dark">#121212</color>
+
+    <!-- Glassmorphism Utilities -->
+    <color name="glass_background">#1AFFFFFF</color>    <!-- 10% White -->
+    <color name="glass_border">#33FFFFFF</color>    <!-- 20% White -->
+    <color name="glass_highlight">#0DFFFFFF</color>    <!-- 5% White -->
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#1cb5e0</color>    <!-- Cyan -->
+    <color name="gradient_end">#000046</color>    <!-- Dark Blue -->
+
+    <!-- Custom Theme Colors (Preserved) -->
+    <color name="custom_primary">#FF5722</color>
+    <color name="custom_secondary">#FFC107</color>
+</resources>
